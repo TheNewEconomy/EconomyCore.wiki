@@ -1,6 +1,9 @@
 # Translation Guide
  The New Economy supports translations, as well as, multi-language support. In order to provide the end-user with the best experience, we try to provide community translated translation files. This guide is to explain what should be translated, and what should not.
 
+## Crowdin
+TNE utilizes Crowdin for managing translation contributions. You may join the crowdin project [here](https://crowdin.com/project/tne).
+
 ## Special Codes
 The following are considered special codes, and should not be translated.
 * \<aqua\>
