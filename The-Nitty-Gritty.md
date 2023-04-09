@@ -9,4 +9,4 @@ This decision was made to improve efficiency at the database level, not only for
 
 For example, let's take the basics of storing a UUID as a VARCHAR(36). We would require, at minimum, before charset, etc., 37 bytes. This is because there is a byte reserved to outline the data's length and then the 36 bytes for our characters in the UUID. However, as binary, it's simply 16 bytes. TNE's data structure has 14 different UUID-based columns between every core table, which equates to 518 bytes of storage used for just one row in each table. Compare this to the 224 bytes utilized for the same number of rows using the **BINARY** type instead of **VARCHAR**.
 
-Considering this in the longer term of operating a server economy with only 300 accounts, the UUID columns alone will account for 66.6 Kilobytes versus 28.8 Kilobytes using the BINARY type.
+Considering this in the longer term of operating a server economy with only 300 accounts, the UUID columns alone will account for 66.6 Kilobytes versus 28.8 Kilobytes using the **BINARY** type.
