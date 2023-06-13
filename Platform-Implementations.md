@@ -19,6 +19,11 @@ This library handles the commands for TNE.
 
 URL: https://github.com/Revxrsal/Lamp
 
+### Adventure
+This handles all the cool message functionality in TNE.
+
+URL: https://github.com/KyoriPowered/adventure-platform
+
 ## Events
 In TNE, events are all handled internally through the handlers package. The only thing that we need to do on the platform side is to add the event listener and send each TNE handler the proper parameters, which vary depending on the handler.
 
