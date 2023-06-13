@@ -6,15 +6,18 @@ Beyond the internal TNE classes that need to have platform-specific implementati
 
 ### The New Item Library
 This library handles all the platform-specific item-based actions, such as item comparisons, and inventory actions, such as item adding/removal.
+
 URL: https://github.com/TheNewEconomy/TheNewItemLibrary
 
 ### The New Menu Library
 This library handles all the menus inside TNE. If it's in TNE and it's a menu, it goes through this library.
-https://github.com/TheNewEconomy/TNML
+
+URL: https://github.com/TheNewEconomy/TNML
 
 ### Lamp
 This library handles the commands for TNE.
-https://github.com/Revxrsal/Lamp
+
+URL: https://github.com/Revxrsal/Lamp
 
 ## Events
 In TNE, events are all handled internally through the handlers package. The only thing that we need to do on the platform side is to add the event listener and send each TNE handler the proper parameters, which vary depending on the handler.
