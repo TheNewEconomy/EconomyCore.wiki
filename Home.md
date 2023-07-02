@@ -7,6 +7,8 @@
 </p>
 
 ## Platforms
+
+### Server
 - Bukkit
 - Sponge(coming soon)
 - Minestom(coming soon)
