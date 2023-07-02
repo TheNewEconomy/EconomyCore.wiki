@@ -21,7 +21,7 @@
 ## Setup
 - [What are region modes?](https://github.com/TheNewEconomy/EconomyCore/wiki/Region-Modes)
 - How do I currency?
-- Modules?
+- [Modules?](https://github.com/TheNewEconomy/EconomyCore/wiki/Modules)
 - Commands? Permissions?
 - [Detailed Design Decisions](https://github.com/TheNewEconomy/EconomyCore/wiki/The-Nitty-Gritty)
 
@@ -35,4 +35,4 @@ Links for developers.
 
 - [API](https://github.com/TheNewEconomy/EconomyCore/wiki/API)
 - [Implement a new platform](https://github.com/TheNewEconomy/EconomyCore/wiki/Platform-Implementations)
-- Module System
+- [Module System](https://github.com/TheNewEconomy/EconomyCore/wiki/Modules)
