@@ -9,14 +9,15 @@
 ## Platforms
 
 ### Server
-- Bukkit
+- [Bukkit](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$BukkitCore/)
+- [Folia](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$Folia/)
 - Sponge(coming soon)
 - Minestom(coming soon)
 - Fabric(coming soon)
 
 ### Proxy
-- Bungee
-- Velocity
+- [Bungee](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$BungeeCore/)
+- [Velocity](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$VelocityCore/)
 
 ## Setup
 - [What are region modes?](https://github.com/TheNewEconomy/EconomyCore/wiki/Region-Modes)
