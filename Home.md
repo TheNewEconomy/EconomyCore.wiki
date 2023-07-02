@@ -12,6 +12,10 @@
 - Minestom(coming soon)
 - Fabric(coming soon)
 
+### Proxy
+- Bungee
+- Velocity
+
 ## Setup
 - [What are region modes?](https://github.com/TheNewEconomy/EconomyCore/wiki/Region-Modes)
 - How do I currency?
