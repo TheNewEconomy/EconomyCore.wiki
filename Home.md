@@ -37,3 +37,7 @@ Links for developers.
 - [API](https://github.com/TheNewEconomy/EconomyCore/wiki/API)
 - [Implement a new platform](https://github.com/TheNewEconomy/EconomyCore/wiki/Platform-Implementations)
 - [Module System](https://github.com/TheNewEconomy/EconomyCore/wiki/Modules)
+
+## Resources
+
+- [Spigot Material Enum](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
