@@ -11,7 +11,7 @@
 ### Server
 - [Bukkit](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$BukkitCore/)
 - [Folia](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$Folia/)
-- Sponge(coming soon)
+- [Sponge 8]()
 - Minestom(coming soon)
 - Fabric(coming soon)
 
@@ -23,7 +23,7 @@
 - [What are region modes?](https://github.com/TheNewEconomy/EconomyCore/wiki/Region-Modes)
 - How do I currency?
 - [Modules?](https://github.com/TheNewEconomy/EconomyCore/wiki/Modules)
-- Commands? Permissions?
+- [Commands? Permissions?](https://github.com/TheNewEconomy/EconomyCore/wiki/Commands-&-Permissions)
 - [Detailed Design Decisions](https://github.com/TheNewEconomy/EconomyCore/wiki/The-Nitty-Gritty)
 
 ## Translators
