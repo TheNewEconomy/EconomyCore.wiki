@@ -1,6 +1,6 @@
 # How to Convert Old TNE Data
 
-This page outlines how you may go from TNE builds before 0.1.2.0 and convert to it.
+This page outlines how you may go from TNE builds before 0.1.2.0 and convert to it. Please remember to backup your old data, and keep in mind that your old configurations and data are incompatible.
 
 # Step 1
 The first step is to type /tne extract while your server is running the old TNE version. This should generate an extracted.yml file.
