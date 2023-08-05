@@ -12,7 +12,6 @@
 - [Bukkit](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$BukkitCore/)
 - [Folia](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$Folia/)
 - [Sponge 8](https://ci.codemc.io/job/creatorfromhell/job/TNE/net.tnemc$Sponge8Core/)
-- Minestom(coming soon)
 - Fabric(coming soon)
 
 ### Proxy
