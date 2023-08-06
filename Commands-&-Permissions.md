@@ -53,6 +53,7 @@
 | money setall  \<amount\> \[world\] \[currency\] | tne.money.setall | Set the holdings of all players. | ops |
 | money take \<player\> \<amount\> \[world\] \[currency\] | tne.money.take | Removes money from your economy, specifically from a player's balance. | ops |
 | money top \[page\] | tne.money.top | A list of players with the highest balances. | ops |
+| money top \[page\] | tne.money.top.refresh | This permission allows the user to include the refresh argument to refresh the baltop. | ops |
 | money withdraw \<amount\> \[currency\] | tne.money.withdraw | Withdraws money from your virtual balance into its item form. | ops |
 
 ## /transaction
