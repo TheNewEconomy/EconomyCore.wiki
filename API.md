@@ -15,7 +15,7 @@ To use the TNEAPI, you'll have to add the TNE Core as a dependency to your proje
 <dependency>
     <groupId>net.tnemc</groupId>
     <artifactId>EconomyCore</artifactId>
-    <version>0.1.2.0-PRE-1</version>
+    <version>0.1.3.1-RELEASE-1</version>
     <scope>provided</scope>
 </dependency>
 ```
