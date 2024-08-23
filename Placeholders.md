@@ -17,4 +17,4 @@ Valid placeholders are:
 | tne_toppos                                            | returns player's position on baltop                            |
 | tne_toppos_world name or all                          | returns player's balance for specific currency.                |
 | tne_toppos_world name or all_currency name or all     | returns player's balance for specific world and currency.      |
-| tne_toppos_<currency name>\_position\_<pos #>           | returns the value for the position based on the value of Messages.Money.PlaceholderTopEntry in messages.yml      |
+| tne_toppos_\<currency name\>\_position\_<pos #>           | returns the value for the position based on the value of Messages.Money.PlaceholderTopEntry in messages.yml      |
